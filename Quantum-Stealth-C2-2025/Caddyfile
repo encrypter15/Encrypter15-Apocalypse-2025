@@ -1,0 +1,7 @@
+:443 {
+    reverse_proxy localhost:8080
+    tls encrypter15@protonmail.com
+    log {
+        output file /var/log/c2_access.log
+    }
+}
